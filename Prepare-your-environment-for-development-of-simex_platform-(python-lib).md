@@ -14,6 +14,8 @@ In your $HOME, do
 
    `$> git checkout python3`
 
+
+
 ## Activate the simex environment:
 
    `$> module load simex`
@@ -30,3 +32,9 @@ should return something like
 
    `/home/<your_user_name>/simex_platform/Sources/python/SimEx/__init__.py`
 
+## Run the test suite (and redirect errors and log messages to stdout AND a log file).
+### Attention: The test suite takes ~20 minutes to complete. You can also run individual test suites or even individual test methods.
+
+   `$> cd Tests/python/unittest`
+
+   `$> python Test.py -v 2>&1 | tee log`
