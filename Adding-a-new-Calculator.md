@@ -4,6 +4,7 @@ In SimEx, a Calculator is a python class. It serves as an API (application-progr
 # Using a Calculator in python
 The best way to describe what a Calculator does and how it should behave is by example:
 To simulate a diffraction pattern from a single protein, you can use the SingFELPhotonDiffractor. See [this example](https://github.com/eucall-software/simex_notebooks/blob/master/xstal_diffraction.ipynb)  for a standalone SFX simulation, and [this example](https://github.com/eucall-software/simex_notebooks/blob/master/start_to_end_demo.ipynb)
+for a start-to-end simulation.
 
 # Calculators and Parameters
 Each Calculator is constructed by the statement
@@ -16,8 +17,8 @@ The parameters object itself, is constructed very similarily:
 
    `>>> parameters = <CalculatorClassName>Parameters(**kwargs)`
 
-where `**kwargs` is a sequence of `key=value` pairs. Here, the user has to consult the documentation of the Calculator/Parameters class to figure out the names and possible values of each key. E.g. in an interactive python/ipython session, one could 
+where `**kwargs` is a sequence of `key=value` pairs. Here, the user has to consult the documentation of the Calculator/Parameters class to figure out the names and possible values of each key. E.g. in an interactive ipython session, one could 
 
    `>>> ?SingFELPhotonDiffractoParameters`
 
-to query the reference manual for the parameters of the SingFELPhotonDiffractor
+to print the documentation of the parameters corresponding to the diffraction simulator `SingFELPhotonDiffractor`.
