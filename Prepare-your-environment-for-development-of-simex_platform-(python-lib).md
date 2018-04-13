@@ -15,7 +15,6 @@ In your $HOME, do
    `$> git checkout python3`
 
 
-
 ## Activate the simex environment:
 
    `$> module load simex`
@@ -38,3 +37,7 @@ should return something like
    `$> cd Tests/python/unittest`
 
    `$> python Test.py -v 2>&1 | tee log`
+
+
+## Now you can ...
+make changes, add new stuff, commit, push to your remote repo and make pull requests to eucall-software/simex_platform. Ideally, you would run the test suite before pushing anything and only push if the tests passed.
