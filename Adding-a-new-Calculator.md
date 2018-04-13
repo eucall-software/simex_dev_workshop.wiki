@@ -19,6 +19,8 @@ The parameters object itself, is constructed very similarily:
 
 where `**kwargs` is a sequence of `key=value` pairs. Here, the user has to consult the documentation of the Calculator/Parameters class to figure out the names and possible values of each key. E.g. in an interactive ipython session, one could 
 
-   `>>> ?SingFELPhotonDiffractoParameters`
+   `>>> ?SingFELPhotonDiffractorParameters`
 
 to print the documentation of the parameters corresponding to the diffraction simulator `SingFELPhotonDiffractor`.
+
+**NOTE**: You will find that parts of the documentation are severely misleading or simply outdated. Whenever you come across such a case, please either (a) correct in your development repo and submit a pull request or (b) submit a ticket under ["Issues" in eucall-software/simex_platform](https://github.com/eucall-software/simex_platform/issues)
