@@ -14,6 +14,7 @@ In your $HOME, do
 
    `$> git checkout python3`
 
+## DO NOT CONFIGURE/BUILD/INSTALL!!!!!
 
 ## Activate the simex environment:
 
