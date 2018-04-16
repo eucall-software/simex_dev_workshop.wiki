@@ -1,4 +1,7 @@
 # Setting up the simex environment
+* Log into maxwell:
+[https://max-display.desy.de:3443](https://max-display.desy.de:3443)
+
 * In your $HOME, check the following files exist:
     * .zshrc
     * simex_dev_workshop/modulefiles/simex
