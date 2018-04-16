@@ -1,6 +1,5 @@
 # Setting up the simex environment
-* Log into maxwell:
-[https://max-display.desy.de:3443](https://max-display.desy.de:3443)
+* Log into maxwell
 
 * In your $HOME, check the following files exist:
     * .zshrc
